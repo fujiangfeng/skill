@@ -1,7 +1,7 @@
 ---
 name: codex-ledger-dispatch
 description: >-
-  当需要在 Antigravity 主会话负责规划与审查、通过 codex-worker-mcp 将复杂实现、跨模块重构、批量子任务或广度只读调研派发给本机 Codex CLI 执行（尤其是配合 Ledger 单文件任务做「规划 → Codex 执行 → 独立审查 → 增量返工」单窗口闭环）时使用。
+  Antigravity 主会话默认路由技能：凡是较长的开发/整改/调研任务（包括继续执行或返工 Ledger 任务、修复多项审查问题、跨前后端或跨模块实现、多文件重构、补写整组回归测试、批量子任务或广度只读调研），默认必须先读本技能并直接通过 codex-worker-mcp（codex_run_task / codex_run_batch）派发给本机 Codex CLI 执行，无需等用户点名 Codex 或 MCP；主会话仅直办问答、架构规划、局部小改（单点文案/样式/小修）以及最终独立审查与台账收口。
 ---
 
 # Codex Worker MCP 路由与 Ledger 联动
